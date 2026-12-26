@@ -1,0 +1,16 @@
+N=50000000
+sum=578668663
+sumtau=894098529
+maxtp=26
+argmax=33554432
+ratio_bucket_0=23632
+ratio_bucket_1=333371
+ratio_bucket_2=721312
+ratio_bucket_3=1255810
+ratio_bucket_4=1226295
+ratio_bucket_5=2526041
+ratio_bucket_6=3479577
+ratio_bucket_7=4590088
+ratio_bucket_8=6546529
+ratio_bucket_9=2480533
+ratio_bucket_10=26816812
